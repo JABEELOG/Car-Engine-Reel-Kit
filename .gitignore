@@ -1,0 +1,9 @@
+config/.env
+config/_pv/
+config/brand_preview.jpg
+episodes/
+__pycache__/
+*.pyc
+frames/
+fg/
+gp/

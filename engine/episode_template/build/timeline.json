@@ -1,0 +1,103 @@
+{
+ "fps": 30,
+ "total": 102.298,
+ "frames": 3069,
+ "beats": [
+  {
+   "id": "b01",
+   "text": "Putangina, binenta ni Kuya ang catalytic converter ng Vios niya! Limang libo, cash! \"Tubo lang 'yan, gago! Dagdag lakas pa!\" Inukitan pa naman niya 'yon ng pangalan niya... para hindi manakaw.",
+   "vstart": 0.3,
+   "vdur": 11.337,
+   "f0": 0,
+   "f1": 354
+  },
+  {
+   "id": "b02",
+   "text": "Kinabukasan: ang baho! Umilaw ang check engine! Si Misis, naluluha. Hindi sa drama... sa usok!",
+   "vstart": 11.957,
+   "vdur": 7.697,
+   "f0": 354,
+   "f1": 594
+  },
+  {
+   "id": "b03",
+   "text": "Bakit? Pasok tayo sa loob. Dito tayo dadaan... sa tambutso!",
+   "vstart": 19.975,
+   "vdur": 3.816,
+   "f0": 594,
+   "f1": 719
+  },
+  {
+   "id": "b04",
+   "text": "Una, ang muffler. Tagabawas ng ingay. Ayos pa 'to. Sunod, ang catalytic conver... tangina, nasaan na?! Tubo na lang!",
+   "vstart": 24.111,
+   "vdur": 8.584,
+   "f0": 719,
+   "f1": 986
+  },
+  {
+   "id": "b05",
+   "text": "Tuloy! Exhaust valve... BOOM! Dito galing ang usok. At may kasama 'yang lason!",
+   "vstart": 33.015,
+   "vdur": 5.669,
+   "f0": 986,
+   "f1": 1165
+  },
+  {
+   "id": "b06",
+   "text": "Ganito dapat 'yan. Parang bahay ng pukyutan, libo-libong butas. May manipis na balot ng platinum, palladium, at rhodium. Mamahaling metal! Kaya pala may bumibili, gago!",
+   "vstart": 39.004,
+   "vdur": 10.855,
+   "f0": 1165,
+   "f1": 1501
+  },
+  {
+   "id": "b07",
+   "text": "Pumapasok: carbon monoxide, hindi nasunog na gasolina, at NOx. Paglabas, karamihan: nitrogen, singaw ng tubig, at carbon dioxide na lang.",
+   "vstart": 50.179,
+   "vdur": 10.968,
+   "f0": 1501,
+   "f1": 1839
+  },
+  {
+   "id": "b08",
+   "text": "Tinanggal mo? Diretso ang lason sa labas! At ang carbon monoxide, walang amoy, putangina! Kaya kahit may catalytic ka, huwag magpaandar ng makina sa saradong garahe.",
+   "vstart": 61.467,
+   "vdur": 9.643,
+   "f0": 1839,
+   "f1": 2138
+  },
+  {
+   "id": "b09",
+   "text": "E 'yung check engine? May sensor sa likod ng catalytic. Bantay siya. 'Pag wala nang naglilinis... sumbong agad sa computer! Chismoso ang gago!",
+   "vstart": 71.43,
+   "vdur": 8.75,
+   "f0": 2138,
+   "f1": 2410
+  },
+  {
+   "id": "b10",
+   "text": "Dagdag lakas? Sa stock na Vios, huwag kang umasa, tarantado! Puwede ka pang bumagsak sa emission test.",
+   "vstart": 80.5,
+   "vdur": 5.943,
+   "f0": 2410,
+   "f1": 2598
+  },
+  {
+   "id": "b11",
+   "text": "Kaya bumili si Kuya ng kapalit. Surplus. Kinse mil! Pagsilip niya sa ilalim... may nakaukit na pangalan. Tangina... 'yung kanya!",
+   "vstart": 86.764,
+   "vdur": 8.872,
+   "f0": 2598,
+   "f1": 2874
+  },
+  {
+   "id": "b12",
+   "text": "Sabi ni Misis: \"O, 'di ba? Hindi nga nanakaw. Binenta mo lang, gago!\"",
+   "vstart": 95.956,
+   "vdur": 4.942,
+   "f0": 2874,
+   "f1": 3069
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+# Function list (generated)
+
+Arguments exactly as in the code. Functions with the same name exist in both worlds; street and studio never load together.
+
+## Street: `engine/lib/street_base.py`
+
+- `sm(t, a, b)`
+- `back(t, a, b)`
+- `ring(t, a, d=0.18, w=22)`
+- `pose(p, loc, rz=0, parent=None, s=1, **kw)`
+- `face(p, t, eyes='dots', mouth='smile', brows='brow', ex=(), dy=0)`
+- `sit(p, t, look=0, tilt=0, dz=0, wind=0, **kw)`
+- `hidep(*ps)`
+- `car(x, y=0, t=0, slope=0, sink=0, pitch=0, roll=0, spin=None, base=None, shake=0)`
+- `cam(tg, az, el, dist, t, amp=0.4, roll=0, lens=50, fs=0)`
+- `puffs(t, at, on=1, n=26, sp=0.55, size=1, drift=(-0.4, 0, 1.2))`
+- `stars(t, pts, on=1)`
+- `ice(t, on=0)`
+- `sack(loc=None, rot=(0, 0, 0), s=1, sq=0)`
+- `glow(k)`
+- `blinkers(on)`
+- `family(t, m='smile', eyes='dots', brows='brow', ex=(), look=-55, who=('Jun', 'Misis', 'Kidb', 'Lola', 'Kidg'), **kw)`
+- `zz(t, at=None, on=1)`
+- `smoke(col, em=0.25, al=0.36)`
+- `light(on=None, at=None)`
+- `lolawalk(t, x, y=-1.75, rz=62)`: grandma strolls to the right, arms and legs swinging
+- `fam(t, bounce=0, m='smile', eyes='dots', brows='brow', ex=(), look=-50, who=('Jun', 'Misis', 'Kidb', 'Kidg', 'Lola'))`
+- `flat(k)`: blown front-right tyre: wheel drops, car leans on it
+- `sky(k)`
+- `mug(at=None, rz=0)`
+- `flakes(t, at, n=7, r=0.3)`
+- `haze(t, k, col=(0.44, 0.42, 0.36))`
+- `fog(k, col=(0.44, 0.42, 0.36))`
+- `idle(t, x=0, k=1)`
+- `tail(t, x=0, n=16, on=1, size=0.6)`
+- `parols(t)`
+- `load(t, m='smile', eyes='dots', brows='brow', ex=(), who=ALL, sway=1, dz=0, drv=None)`: everyone aboard; drv = driver face (mouth, eyes, brows, extras)
+- `xray(on)`
+- `beads(t, k=0, sp=0.9)`: power flow: engine -> clutch -> gearbox -> shaft -> rear wheels
+- `foot(i, q, over=0.0, side=0)`: shoe on pedal i pressed q 0..1; over = lifted away
+- `hillcam(x, dz, az, el, d, t, amp=0.5, dx=0)`
+- `exh(t, k=1, col=(0.2, 0.2, 0.22), n=22, size=0.9, slope=0)`: black diesel smoke from the tail
+- `clutchsmoke(t, k)`
+- `walk(p, t, x, y, z, rz=62, sp=9, k=1)`
+- `civ(x, y=0, t=0, spin=None, shake=0, z=0, pitch=0, base=0)`
+- `csit(p, t, x=0.34, y=-0.36, look=0, **kw)`
+- `arcs(t, at=None, k=1, n=7, sp=1.5, size=2.6, face_=180, tilt=0, y=-0.02)`: sound waves opening away from the pipe
+- `jt()`
+- `blast(t, k=1, n=7, size=2.4, smk=1, col=(0.24, 0.24, 0.27), s2=0.7)`: noise + black smoke from the open pipe
+- `stand(p, x, y, t, rz=0, z=0, **kw)`
+- `drv(t, m='smile', e='happy', b='brow', ex=(), look=-40, **kw)`
+- `tsin(at=None, rot=(0, 0, 0), parent=None, s=1.5)`
+- `baby(t, cry=1, x=0)`: neighbour's room: baby in the crib, mother holding her ears
+- `swing(t)`
+- `put(n, loc, rot=(0, 0, 0), s=1)`
+- `hood(k)`
+- `steam(t, x, k=1, y=0.6, s=1.0, n=26)`
+- `dcol(i, k)`
+- `dcar(x, t, y=-0.95, **kw)`
+- `dcam(x, dz, az, el, d, t, amp=0.5, dx=0)`
+- `zcar(s, t, k=0.21)`: tiny jeep on the switchbacks, s = leg number + fraction
+- `brakelight(k)`
+- `hotwheels(t, k, slope=-SL)`: smoke off the rear wheels
+- `xbeads(t, k, sp)`: red pull runs from the wheels up to the engine; engine braking
+- `ecar(p, x=0, y=0, t=0, rz=0, z=0, pitch=0, shake=0.0, spin=None)`
+- `eoff()`
+- `esit(q, p, t, y=0.34, look=0, dx=0, **kw)`
+- `araw(t, at, s=0.6)`
+- `pay(at, a=0, s=1.3)`
+- `init_(t, x, y, z=1.2, k=1)`
+- `flk(t, q, n=16, k=1)`: cold flakes blowing from the dash inside the car
+- `off14()`
+- `sepia(k)`
+- `hose(p, at, noz, nrot=(0, 0, 0), hang=False)`: pump p stands at 'at', nozzle at 'noz' (None = in its holster)
+- `drvp(p, t, m='smile', e='dots', b='brow', ex=(), look=-40, **kw)`
+- `aboard(t, who=('Lola', 'Ana', 'Tom', 'Kidb'), m='smile', eyes='dots', brows='brow', ex=())`
+- `inhand(p, side='R', off=(0, 0, -0.3))`
+- `run(p, t, x, y, rz=66, panic=False, **kw)`
+- `helmet(p, s=1)`
+- `wil(x, y=0, t=0, shake=0, rz=0)`
+- `wsit(p, t, y=0.34, look=-50, **kw)`
+- `off16()`
+- `seat(car_, p, t, m='smile', e='dots', b='brow', ex=(), look=-58, y=-0.26, **kw)`
+- `hat(at_=None, rot=(0, 0, 0), tip=0)`: Kuya's cap: on his head, or flying at a world point
+- `lid(k)`
+- `bay(x=0, z=0, y=0)`
+- `vapor(t, k=1, s=0.8, up=1.7, n=26, dx=-0.25, at_=None, sp=0.85, col=(0.96, 0.97, 1.0), al=0.42)`
+- `handp(p, side='R', off=(0, 0, -0.3))`
+- `putobox(at_, rz=0, left=6, s=0.8)`
+- `carry(p, t, rz=0, left=6)`
+- `splash(t, a, b, k=1, h=0.55, s=0.55)`
+- `clock(at_, h, m, s=1, rz=0)`
+
+## Studio: `engine/lib/studio_base.py`
+
+- `bez(p, n)`
+- `mat(nm, col, em, rough=0.35, metal=0.8)`
+- `tube_mesh(nm, pts, r, m, seg=96)`
+- `boy(P_, h, roll=0.0, sx=1.0, sy=1.0, tint=(1, 1, 1))`: middle at world P_, h = world height of the 610-unit body
+- `scr(u, v, d)`: world point at screen u, v (0..1 from top left) and distance d in front of the camera
+- `unscr(P_)`
+- `hs(h, d)`
+- `look(p, tg, lens, roll, kick=0.0, t=0.0, truck=0.0)`
+- `K(t, keys)`
+- `view(t, keys, kick=0.0, truck=0.0)`: keys: (t, (target xyz, azimuth, elevation, distance, lens, roll))
+- `at(t, keys, d, roll=0.0, sx=1.0, sy=1.0, tint=(1, 1, 1), bob=1.0)`: guide pinned to the screen: keys (t, (u, v, height as part of the screen))
+- `swoop(t, t0, end, side=1, dur=0.5)`: entrance: big and close past the lens, then settles with a small overshoot
+- `ride(p, H1=1.16, fall=None, tn=(1, 1, 1), jig=0.0)`: standing on the piston crown of cylinder p, squeezed between crown and head
+- `balls(t, b0, zh, life=0.62)`
+- `tunnel(T, t, a, b, cols)`: fly through the pipe between a and b, guide in front of the lens
+- `puffs(t, at_, k, n=24, size=0.62, sp=0.55, col=(0.8, 0.82, 0.86), wind=(0.25, 0, 2.6), spread=0.7, al=0.34, fw=-0.5)`
+- `dot(kind, j, p, r, col, a=1)`
+- `new(o)`
+- `half(nm, pts, ro, ri, m=SM, seg=26)`: back half of a pipe wall with a red cut face; radii may be functions of the point number
+- `box(nm, x0, x1, y0, y1, z0, z1, m)`
+- `crr(i)`
+- `T2(q)`
+- `baffle(nm, x, zc, rh=0.46, R1=1.42)`
+- `arcm(nm)`
+- `onroute(x)`
+- `kx(t, keys)`: monotone smooth keys
+
+## Engines: `engine/lib/engine_parts.py`
+
+- `sm(t, a, b)`
+- `back(t, a, b)`
+- `interp(t, k)`
+- `lift(phase, pk)`
+- `lerp3(a, b, k)`
+- `gas(ph)`
+- `engine(p, th, xs, offs, e=0.0, mode='full', ek=1.0, show=None, per=None)`: per: dict part->explode amount override
+- `acc(th, e=0.0, comp='full', hide=(), only=None, hoses=True, clutch=1.0, cx=0.0, split=0.0)`: belt drive. e = explode amount (parts slide out along +x), comp full|cut, split = compressor internals slid apart
+- `arclen(P_)`
+- `at(P_, L_, s)`
+- `dots(kind, n, t, v, s0=0.0, s1=1.0, size=0.055)`: steady stream of n dots along the exhaust (E) or air (A) route between fractions s0..s1 of its length
+- `nodots()`
+- `turbo(t, on=1, cut=1, pipes=1, dx=0.0, heat=0.3, k=1.0)`
+- `fill(t, th, na, nf)`: air (blue) and fuel (gold) dots inside the four cylinders, visible until they burn
+- `nd(m)`
+- `temp(k)`: paint the metal: -1 icy blue, 0 natural, +1 warm orange
+- `oilflow(t, n=130, v=1.7, front=1.0)`
+- `turboil(t, n=60)`: oil feed drops through the bearing housing of the turbo
+- `spray(t, th, n=26)`: fuel fan from each injector tip while the piston goes down
+- `carbo(t, ch, thr)`: ch = choke opening 0..1, thr = throttle opening; air falls through, fuel is sucked out of the nozzle
+- `cam(c0, c1, t, t0, t1, amp=0.3, kick=0)`
+- `ring(t, a, d=0.18)`
+- `vis(root, *hide)`
+- `crown(ph)`
+- `cyl(p, ph, col=(0.03, 0.25, 0.95), al=0.4, fire=0, loc=(0, 0, 0), hide=())`: big cylinder at cam phase ph (0 intake, 180 squeeze, 360 power, 540 exhaust)
+- `fill(p, t, prog, n, col, kind='A', off=0, drift=1, size=0.05, sel=1.0)`: n dots; they come in through the left port while prog goes 0..1, then swarm inside the chamber
+- `spray(p, t, k, col, n=90, reach=0.92, off=0, drop=0.16, size=0.034)`: fan of droplets from the injector tip
+- `sparks(t, t0, at, n=40, col=(2.6, 1.5, 0.3), sp=2.2, off=100, size=0.03)`
+- `hotc(k)`
+- `flame(u)`
+- `pump(t, col, film, fuel=0.6, sp=3.2, scr=False, jam=0)`: injection pump; col = fuel colour, film = thickness of the oily layer 0..1
+- `which(t)`
+- `pose(t)`
+
+## Engine fixes: `engine/lib/engines.py`
+
+- `cyl(p, ph, col=(0.03, 0.25, 0.95), al=0.4, fire=0, loc=(0, 0, 0), hide=())`
+- `jeng(th)`: the whole jeepney diesel
+
+## The little mechanic: `engine/lib/mechanic.py`
+
+- `mark(x, y, h, c=WH, st='')`: the creator's text on his shirt and screwdriver; nothing when logo_text is empty
+- `P(d, f, w=9, s=INK, ex='')`
+- `E(x, y, rx, ry, f, w=9, s=INK, ex='')`
+- `tube(x0, y0, x1, y1, bend, w, c, c2=None)`
+- `hand(x, y, a, big, pose='fist')`: big = oversized yellow work glove; pose point = index finger out
+- `eye(x, y, r, px=0, py=0, pr=0.42, lid=0)`
+- `spiral(x, y, r)`
+- `mouth(y, g)`
+- `face(m, dx=0)`: drawn around the head centre (0,0); dx shifts the features toward where he looks
+- `head(m, dx=0, tilt=0, soot=False)`
+- `driver(l=1.0, on=1, fl=1.0)`: his ride: a giant screwdriver, handle behind, tip in front, thrust from the handle
+- `char(m='tuwa', aL=(-150, -330), aR=(190, -330), bL=30, bR=-30, hL=('fist', 200), hR=('point', -20), lean=0, tilt=0, dx=10, legs=((-52, 0), (52, 0)), soot=False, tool=True)`
+- `wrench()`
+- `svg(w, h, body, bg=None)`
+- `png(s, w, h, out)`
+- `T(x, y, s, t, c=WH, a='middle')`
